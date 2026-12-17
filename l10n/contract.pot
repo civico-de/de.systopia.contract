@@ -98,7 +98,7 @@ msgstr ""
 msgid "Campaign"
 msgstr ""
 
-#: CRM/Contract/Form/Create.php CRM/Contract/Form/Modify.php managed/90-SavedSearch_Related_Memberships.mgd.php
+#: CRM/Contract/Form/Create.php CRM/Contract/Form/Modify.php
 msgid "Membership type"
 msgstr ""
 
@@ -702,7 +702,7 @@ msgstr ""
 msgid "Activity Medium"
 msgstr ""
 
-#: Civi/Contract/Api4/Action/ContractRelatedMembership/GetFieldsAction.php managed/90-SavedSearch_Related_Memberships.mgd.php
+#: Civi/Contract/Api4/Action/ContractRelatedMembership/GetFieldsAction.php
 msgid "Membership ID"
 msgstr ""
 
@@ -922,12 +922,8 @@ msgstr ""
 msgid "End Related Membership (Contract)"
 msgstr ""
 
-#: ang/afsearchPrimaryAndSecondaryMemberships.aff.php managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Primary and Secondary Memberships"
-msgstr ""
-
-#: ang/afsearchRelatedMemberships.aff.php managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Related Memberships"
+#: ang/afsearchMembershipContracts.aff.php managed/90-SavedSearch_Related_Memberships.mgd.php
+msgid "Membership Contracts"
 msgstr ""
 
 #: ang/contract/reinstatePayment.directive.js ang/contract/suspendPayment.directive.js
@@ -1175,59 +1171,19 @@ msgid "Payment Information"
 msgstr ""
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Primary and Secondary Memberships Table"
+msgid "Secondary Memberships of Contracts"
 msgstr ""
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "This display shows primary and associated secondary memberships."
+msgid "Related memberships"
 msgstr ""
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Contact sort name"
+msgid "Contract History"
 msgstr ""
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Member since"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Start date"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "End date"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php templates/CRM/Contract/Page/Review.tpl
-msgid "Status"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "View"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Update"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Pause"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "End"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Contact"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Parent membership"
-msgstr ""
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Add related membership"
+msgid "Contract History Table 1"
 msgstr ""
 
 #: schema/ContractMembershipRelation.entityType.php
@@ -1444,6 +1400,10 @@ msgstr ""
 
 #: templates/CRM/Contract/Page/Review.tpl
 msgid "Added by"
+msgstr ""
+
+#: templates/CRM/Contract/Page/Review.tpl
+msgid "Status"
 msgstr ""
 
 #: templates/CRM/Contract/Page/Review.tpl

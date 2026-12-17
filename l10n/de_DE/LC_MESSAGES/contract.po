@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.0.1\n"
 
 #: CRM/Contract/BAO/ContractPaymentLink.php
 msgid "unknown"
@@ -155,7 +155,6 @@ msgid "Campaign"
 msgstr "Kampagne"
 
 #: CRM/Contract/Form/Create.php CRM/Contract/Form/Modify.php
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
 msgid "Membership type"
 msgstr "Mitgliedschaftstyp"
 
@@ -895,7 +894,6 @@ msgid "Activity Medium"
 msgstr "Aktivitäts-Medium"
 
 #: Civi/Contract/Api4/Action/ContractRelatedMembership/GetFieldsAction.php
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
 msgid "Membership ID"
 msgstr "Mitgliedschafts-ID"
 
@@ -1127,15 +1125,10 @@ msgstr "Abgeleitete Mitgliedschaft (Contract)"
 msgid "End Related Membership (Contract)"
 msgstr "Abgeleitete Mitgliedschaft beenden (Contract)"
 
-#: ang/afsearchPrimaryAndSecondaryMemberships.aff.php
+#: ang/afsearchMembershipContracts.aff.php
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Primary and Secondary Memberships"
-msgstr "Primäre und sekundäre Mitgliedschaften"
-
-#: ang/afsearchRelatedMemberships.aff.php
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Related Memberships"
-msgstr "Abgeleitete Mitgliedschaften"
+msgid "Membership Contracts"
+msgstr "Mitgliedschaftsverträge"
 
 #: ang/contract/reinstatePayment.directive.js
 #: ang/contract/suspendPayment.directive.js
@@ -1395,61 +1388,20 @@ msgid "Payment Information"
 msgstr "Zahlungsinformationen"
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Primary and Secondary Memberships Table"
-msgstr "Primäre und sekundäre Mitgliedschaften Tabelle"
+msgid "Secondary Memberships of Contracts"
+msgstr "Sekundäre Mitgliedschaften von Verträgen"
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "This display shows primary and associated secondary memberships."
-msgstr ""
+msgid "Related memberships"
+msgstr "Abgeleitete Mitgliedschaften"
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Contact sort name"
-msgstr "Kontakt Sortiername"
+msgid "Contract History"
+msgstr "Vertragshistorie"
 
 #: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Member since"
-msgstr "Mitglied seit"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Start date"
-msgstr "Startdatum"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "End date"
-msgstr "Enddatum"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-#: templates/CRM/Contract/Page/Review.tpl
-msgid "Status"
-msgstr "Status"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "View"
-msgstr "Anischt"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Update"
-msgstr "Ändern"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Pause"
-msgstr "Pausieren"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "End"
-msgstr "Ende"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Contact"
-msgstr "Kontakt"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Parent membership"
-msgstr "Übergeordnete Mitgliedschaft"
-
-#: managed/90-SavedSearch_Related_Memberships.mgd.php
-msgid "Add related membership"
-msgstr "Abgeleitete Mitgliedschaft hinzufügen"
+msgid "Contract History Table 1"
+msgstr "Vertragshistorie Tabelle 1"
 
 #: schema/ContractMembershipRelation.entityType.php
 msgid "Related Membership Definition"
@@ -1719,6 +1671,10 @@ msgid "Added by"
 msgstr "Erfasst von"
 
 #: templates/CRM/Contract/Page/Review.tpl
+msgid "Status"
+msgstr "Status"
+
+#: templates/CRM/Contract/Page/Review.tpl
 msgid "Actions"
 msgstr "Aktionen"
 
@@ -1733,3 +1689,39 @@ msgstr "Zahlung für Mitgliedschaft / Vertrag"
 #: templates/CRM/Contribute/Page/ContributionRecur/ContractPaymentLink.tpl
 msgid "Used to Pay for Contract"
 msgstr "Zahlte Vertrag"
+
+#~ msgid "Primary and Secondary Memberships"
+#~ msgstr "Primäre und sekundäre Mitgliedschaften"
+
+#~ msgid "Primary and Secondary Memberships Table"
+#~ msgstr "Primäre und sekundäre Mitgliedschaften Tabelle"
+
+#~ msgid "Member since"
+#~ msgstr "Mitglied seit"
+
+#~ msgid "Start date"
+#~ msgstr "Startdatum"
+
+#~ msgid "End date"
+#~ msgstr "Enddatum"
+
+#~ msgid "View"
+#~ msgstr "Anischt"
+
+#~ msgid "Update"
+#~ msgstr "Ändern"
+
+#~ msgid "Pause"
+#~ msgstr "Pausieren"
+
+#~ msgid "End"
+#~ msgstr "Ende"
+
+#~ msgid "Contact"
+#~ msgstr "Kontakt"
+
+#~ msgid "Parent membership"
+#~ msgstr "Übergeordnete Mitgliedschaft"
+
+#~ msgid "Add related membership"
+#~ msgstr "Abgeleitete Mitgliedschaft hinzufügen"
