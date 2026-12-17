@@ -1186,6 +1186,10 @@ msgstr ""
 msgid "Contract History Table 1"
 msgstr ""
 
+#: managed/90-SavedSearch_Related_Memberships.mgd.php
+msgid "Add Membership"
+msgstr ""
+
 #: schema/ContractMembershipRelation.entityType.php
 msgid "Related Membership Definition"
 msgstr ""

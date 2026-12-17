@@ -545,7 +545,7 @@ return [
           'toolbar' => [
             [
               'entity' => '',
-              'text' => 'Add Membership',
+              'text' => E::ts('Add Membership'),
               'icon' => 'fa-plus',
               'target' => 'crm-popup',
               'action' => '',

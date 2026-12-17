@@ -1403,6 +1403,10 @@ msgstr "Vertragshistorie"
 msgid "Contract History Table 1"
 msgstr "Vertragshistorie Tabelle 1"
 
+#: managed/90-SavedSearch_Related_Memberships.mgd.php
+msgid "Add Membership"
+msgstr "Mitgliedschaft hinzufügen"
+
 #: schema/ContractMembershipRelation.entityType.php
 msgid "Related Membership Definition"
 msgstr "Definition der zugehörigen Mitgliedschaft"
