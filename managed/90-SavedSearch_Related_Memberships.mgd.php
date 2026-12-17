@@ -542,6 +542,20 @@ return [
           ],
           'cssRules' => [],
           'columnMode' => 'custom',
+          'toolbar' => [
+            [
+              'entity' => '',
+              'text' => 'Add Membership',
+              'icon' => 'fa-plus',
+              'target' => 'crm-popup',
+              'action' => '',
+              'style' => 'default',
+              'join' => '',
+              'path' => 'civicrm/contract/create?cid=[contact_id]',
+              'task' => '',
+              'conditions' => [],
+            ],
+          ],
         ],
       ],
       'match' => [
