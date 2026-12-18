@@ -13,8 +13,6 @@ use CRM_Contract_ExtensionUtil as E;
 
 /**
  * Interface to CiviSEPA functions
- *
- * @todo resolve hard dependency to CiviSEPA module
  */
 class CRM_Contract_SepaLogic {
 
